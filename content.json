@@ -1,23 +1,15 @@
 {
     "sections": [
         {
-            "id": "live-projects",
-            "title": "Live Projects",
+            "id": "currently-building",
+            "title": "Currently Building",
             "content": [
                 {
-                    "title": "beautifulqr.co",
-                    "description": "QR codes don't need to be so ugly anymore. beautifulqr.co is a SaaS product that aims to make AI qr codes accessible to everyone.",
-                    "link": "https://beautifulqr.co",
-                    "image": "images/beautifulqr.webp",
+                    "title": "Comflyant",
+                    "description": "The communication layer for UK healthcare: a single REST API that delivers lightweight forms and schedule management over SMS, backed by compliant, UK-resident data storage.",
+                    "link": "https://comflyant.co.uk",
+                    "image": "images/comflyant.webp",
                     "technology": [
-                        {
-                            "name": "NEXT.js",
-                            "link": "https://nextjs.org/"
-                        },
-                        {
-                            "name": "Tailwind CSS",
-                            "link": "https://tailwindcss.com/"
-                        },
                         {
                             "name": "python",
                             "link": "https://www.python.org/"
@@ -27,22 +19,136 @@
                             "link": "https://fastapi.tiangolo.com/"
                         },
                         {
-                            "name": "Vercel",
-                            "link": "https://vercel.com/"
+                            "name": "PostgreSQL",
+                            "link": "https://www.postgresql.org/"
+                        },
+                        {
+                            "name": "Google Cloud",
+                            "link": "https://cloud.google.com/"
+                        }
+                    ]
+                },
+                {
+                    "title": "Moodulate",
+                    "description": "An engagement layer on top of comflyant for mental-health clinics. Drafts forms and plans with AI, schedules and sends them over SMS, and surfaces insights from responses, all driven over comflyant's /v1 API.",
+                    "link": "https://moodulate.ai",
+                    "image": "images/moodulate2.webp",
+                    "technology": [
+                        {
+                            "name": "python",
+                            "link": "https://www.python.org/"
+                        },
+                        {
+                            "name": "FastAPI",
+                            "link": "https://fastapi.tiangolo.com/"
+                        },
+                        {
+                            "name": "PostgreSQL",
+                            "link": "https://www.postgresql.org/"
+                        },
+                        {
+                            "name": "Google Cloud",
+                            "link": "https://cloud.google.com/"
+                        },
+                        {
+                            "name": "Terraform",
+                            "link": "https://www.terraform.io/"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "live-projects",
+            "title": "Live Projects",
+            "content": [
+                {
+                    "title": "saygent.co",
+                    "description": "AI phone-support agents for any business. Orchestrates live calls across Twilio, the OpenAI Realtime API, and ElevenLabs for low-latency, interruptible voice, with call analytics and configurable tools.",
+                    "link": "https://saygent.co",
+                    "image": "images/saygent.webp",
+                    "technology": [
+                        {
+                            "name": "NEXT.js",
+                            "link": "https://nextjs.org/"
+                        },
+                        {
+                            "name": "React",
+                            "link": "https://react.dev/"
+                        },
+                        {
+                            "name": "Tailwind CSS",
+                            "link": "https://tailwindcss.com/"
+                        },
+                        {
+                            "name": "TypeScript",
+                            "link": "https://www.typescriptlang.org/"
                         },
                         {
                             "name": "supabase",
                             "link": "https://supabase.com/"
                         },
                         {
-                            "name": "Stripe",
-                            "link": "https://stripe.com/"
+                            "name": "Twilio",
+                            "link": "https://www.twilio.com/"
                         },
                         {
-                            "name": "Stable Diffusion",
-                            "link": "https://stabilityai.com/stable-diffusion"
+                            "name": "OpenAI Realtime",
+                            "link": "https://platform.openai.com/docs/guides/realtime"
+                        },
+                        {
+                            "name": "ElevenLabs",
+                            "link": "https://elevenlabs.io/"
                         }
-                    ] 
+                    ]
+                },
+                {
+                    "title": "Finding Out",
+                    "description": "An AI consultancy that reaches businesses through targeted ad campaigns and cold-calling outreach to surface their pain points, then builds the intelligent automation and production LLM systems to solve them.",
+                    "link": "https://findingout.co",
+                    "image": "images/findingout.webp",
+                    "technology": [
+                        {
+                            "name": "NEXT.js",
+                            "link": "https://nextjs.org/"
+                        },
+                        {
+                            "name": "React",
+                            "link": "https://react.dev/"
+                        },
+                        {
+                            "name": "Tailwind CSS",
+                            "link": "https://tailwindcss.com/"
+                        }
+                    ]
+                },
+                {
+                    "title": "elareel",
+                    "description": "Uses video-understanding models to read each Instagram and YouTube clip from its caption, audio transcript, and on-screen text, giving users real insight into what they're watching. A second brain organises your saves into a queryable knowledge graph with GraphRAG.",
+                    "link": "https://elareel.com",
+                    "image": "images/elareel.webp",
+                    "technology": [
+                        {
+                            "name": "python",
+                            "link": "https://www.python.org/"
+                        },
+                        {
+                            "name": "FastAPI",
+                            "link": "https://fastapi.tiangolo.com/"
+                        },
+                        {
+                            "name": "PostgreSQL",
+                            "link": "https://www.postgresql.org/"
+                        },
+                        {
+                            "name": "Vertex AI",
+                            "link": "https://cloud.google.com/vertex-ai"
+                        },
+                        {
+                            "name": "Google Cloud",
+                            "link": "https://cloud.google.com/"
+                        }
+                    ]
                 },
                 {
                     "title": "Finding Time",
@@ -83,7 +189,7 @@
                         {
                             "name": "Figma",
                             "link": "https://www.figma.com/"
-                        }                            
+                        }
                     ]
                 },
                 {
@@ -108,6 +214,46 @@
             "id": "archive",
             "title": "Archive",
             "content": [
+                {
+                    "title": "beautifulqr.co",
+                    "description": "QR codes don't need to be so ugly anymore. beautifulqr.co is a SaaS product that aims to make AI qr codes accessible to everyone.",
+                    "link": "https://beautifulqr.co",
+                    "image": "images/beautifulqr.webp",
+                    "technology": [
+                        {
+                            "name": "NEXT.js",
+                            "link": "https://nextjs.org/"
+                        },
+                        {
+                            "name": "Tailwind CSS",
+                            "link": "https://tailwindcss.com/"
+                        },
+                        {
+                            "name": "python",
+                            "link": "https://www.python.org/"
+                        },
+                        {
+                            "name": "FastAPI",
+                            "link": "https://fastapi.tiangolo.com/"
+                        },
+                        {
+                            "name": "Vercel",
+                            "link": "https://vercel.com/"
+                        },
+                        {
+                            "name": "supabase",
+                            "link": "https://supabase.com/"
+                        },
+                        {
+                            "name": "Stripe",
+                            "link": "https://stripe.com/"
+                        },
+                        {
+                            "name": "Stable Diffusion",
+                            "link": "https://stabilityai.com/stable-diffusion"
+                        }
+                    ]
+                },
                 {
                     "title": "Finding Peace Again",
                     "description": "To help medical volunteers disseminate information to refugees, I created a GenAI chatbot accessible over WhatsApp integrated with the Google Drive API. ",
@@ -137,38 +283,6 @@
                     ]
                 },
                 {
-                    "title": "Moodulate",
-                    "description": "Working with a child psychotherapist I built a PoC app that was pitched to an NHS trust. It helped deliver mental health questionnaires over WhatsApp and draw insights from the data. ",
-                    "link": "",
-                    "image": "images/moodulate2.webp",
-                    "technology": [
-                        {
-                            "name": "python",
-                            "link": "https://www.python.org/"
-                        },
-                        {
-                            "name": "FastAPI",
-                            "link": "https://fastapi.tiangolo.com/"
-                        },
-                        {   
-                            "name": "SvelteKit",
-                            "link": "https://svelte.dev/"
-                        },
-                        {
-                            "name": "LangChain",
-                            "link": "https://www.langchain.com/"
-                        },
-                        {
-                            "name": "Render",
-                            "link": "https://render.com/"
-                        },
-                        {
-                            "name": "supabase",
-                            "link": "https://supabase.com/"
-                        }
-                    ]
-                },
-                {
                     "title": "nea",
                     "description": "On the Apple Store with 250+ downloads: Nea is an app blocker for students that attempted to reverse dark UX patterns combined with the latest research in behaviour change design to enforce good study habits.",
                     "link": "https://apps.apple.com/gb/app/nea/id6446169698",
@@ -181,7 +295,7 @@
                         {
                             "name": "Firebase",
                             "link": "https://firebase.google.com/"
-                        }                        
+                        }
                     ]
                 },
                 {

@@ -6,7 +6,7 @@
             "content": [
                 {
                     "title": "Comflyant",
-                    "description": "The communication layer for UK healthcare: a single REST API that delivers lightweight forms and schedule management over SMS, backed by compliant, UK-resident data storage.",
+                    "description": "The communication layer for UK healthcare: lightweight forms and schedule management over SMS, backed by compliant, UK-resident data storage.",
                     "link": "https://comflyant.co.uk",
                     "image": "images/comflyant.webp",
                     "technology": [
@@ -30,7 +30,7 @@
                 },
                 {
                     "title": "Moodulate",
-                    "description": "An engagement layer on top of comflyant for mental-health clinics. Drafts forms and plans with AI, schedules and sends them over SMS, and surfaces insights from responses, all driven over comflyant's /v1 API.",
+                    "description": "An engagement layer on top of comflyant for mental-health clinics. Drafts forms and plans with AI, schedules and sends them over SMS, and surfaces insights from responses, all driven over comflyant's API. Awarded a grant to develop the platform.",
                     "link": "https://moodulate.ai",
                     "image": "images/moodulate2.webp",
                     "technology": [

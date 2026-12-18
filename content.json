@@ -63,46 +63,6 @@
             "title": "Live Projects",
             "content": [
                 {
-                    "title": "saygent.co",
-                    "description": "AI phone-support agents for any business. Orchestrates live calls across Twilio, the OpenAI Realtime API, and ElevenLabs for low-latency, interruptible voice, with call analytics and configurable tools.",
-                    "link": "https://saygent.co",
-                    "image": "images/saygent.webp",
-                    "technology": [
-                        {
-                            "name": "NEXT.js",
-                            "link": "https://nextjs.org/"
-                        },
-                        {
-                            "name": "React",
-                            "link": "https://react.dev/"
-                        },
-                        {
-                            "name": "Tailwind CSS",
-                            "link": "https://tailwindcss.com/"
-                        },
-                        {
-                            "name": "TypeScript",
-                            "link": "https://www.typescriptlang.org/"
-                        },
-                        {
-                            "name": "supabase",
-                            "link": "https://supabase.com/"
-                        },
-                        {
-                            "name": "Twilio",
-                            "link": "https://www.twilio.com/"
-                        },
-                        {
-                            "name": "OpenAI Realtime",
-                            "link": "https://platform.openai.com/docs/guides/realtime"
-                        },
-                        {
-                            "name": "ElevenLabs",
-                            "link": "https://elevenlabs.io/"
-                        }
-                    ]
-                },
-                {
                     "title": "Finding Out",
                     "description": "An AI consultancy that reaches businesses through targeted ad campaigns and cold-calling outreach to surface their pain points, then builds the intelligent automation and production LLM systems to solve them.",
                     "link": "https://findingout.co",
@@ -124,7 +84,7 @@
                 },
                 {
                     "title": "elareel",
-                    "description": "Uses video-understanding models to read each Instagram and YouTube clip from its caption, audio transcript, and on-screen text, giving users real insight into what they're watching. A second brain organises your saves into a queryable knowledge graph with GraphRAG.",
+                    "description": "Uses video-understanding models to read each Instagram and YouTube clip from its caption, audio transcript, and on-screen text, giving users real insight into what they're watching. A second brain organises the user's saves into a queryable knowledge graph with GraphRAG.",
                     "link": "https://elareel.com",
                     "image": "images/elareel.webp",
                     "technology": [
@@ -174,7 +134,7 @@
             "content": [
                 {
                     "title": "adaicons",
-                    "description": "With 179 weekly downloads, adaicons is a modern and mature icon pack inspired by MS copilot with a focus on data and AI.",
+                    "description": "With 64 weekly downloads on last check, adaicons is a modern and mature icon pack inspired by MS copilot with a focus on data and AI, handmade in Figma.",
                     "link": "https://www.npmjs.com/package/adaicons",
                     "image": "images/adaicons2.webp",
                     "technology": [
@@ -214,6 +174,46 @@
             "id": "archive",
             "title": "Archive",
             "content": [
+                {
+                    "title": "saygent.co",
+                    "description": "AI phone-support agents for any business. Orchestrates live calls across Twilio, the OpenAI Realtime API, and ElevenLabs for low-latency, interruptible voice, with call analytics and configurable tools.",
+                    "link": "https://saygent.co",
+                    "image": "images/saygent.webp",
+                    "technology": [
+                        {
+                            "name": "NEXT.js",
+                            "link": "https://nextjs.org/"
+                        },
+                        {
+                            "name": "React",
+                            "link": "https://react.dev/"
+                        },
+                        {
+                            "name": "Tailwind CSS",
+                            "link": "https://tailwindcss.com/"
+                        },
+                        {
+                            "name": "TypeScript",
+                            "link": "https://www.typescriptlang.org/"
+                        },
+                        {
+                            "name": "supabase",
+                            "link": "https://supabase.com/"
+                        },
+                        {
+                            "name": "Twilio",
+                            "link": "https://www.twilio.com/"
+                        },
+                        {
+                            "name": "OpenAI Realtime",
+                            "link": "https://platform.openai.com/docs/guides/realtime"
+                        },
+                        {
+                            "name": "ElevenLabs",
+                            "link": "https://elevenlabs.io/"
+                        }
+                    ]
+                },
                 {
                     "title": "beautifulqr.co",
                     "description": "QR codes don't need to be so ugly anymore. beautifulqr.co is a SaaS product that aims to make AI qr codes accessible to everyone.",
